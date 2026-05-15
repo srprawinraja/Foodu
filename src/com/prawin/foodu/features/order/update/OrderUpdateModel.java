@@ -5,7 +5,7 @@ import com.prawin.foodu.data.repositary.FooduDB;
 
 import java.util.List;
 
-public class OrderUpdateModel {
+class OrderUpdateModel {
     private final OrderUpdateView orderUpdateView;
 
     public OrderUpdateModel(OrderUpdateView orderUpdateView) {

@@ -8,7 +8,7 @@ import com.prawin.foodu.features.menuitem.detail.MenuItemDetailView;
 
 import java.util.List;
 
-public class OrderDetailModel {
+class OrderDetailModel {
     private final OrderDetailView orderDetailView;
 
     OrderDetailModel(OrderDetailView orderDetailView) {

@@ -3,7 +3,7 @@ package com.prawin.foodu.features.menuitem.add;
 import com.prawin.foodu.data.dto.MenuItem;
 import com.prawin.foodu.data.repositary.FooduDB;
 
-public class MenuItemAddModel {
+class MenuItemAddModel {
     private final MenuItemAddView menuItemAddView;
     MenuItemAddModel(MenuItemAddView menuItemAddView) {
         this.menuItemAddView = menuItemAddView;

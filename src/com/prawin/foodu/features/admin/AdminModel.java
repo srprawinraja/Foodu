@@ -12,6 +12,6 @@ class AdminModel {
             adminView.showUnauthorized();
             return;
         }
-        adminView.showMenuItemMenu();
+        adminView.showAdminMenu();
     }
 }

@@ -7,7 +7,7 @@ import com.prawin.foodu.features.menuitem.detail.MenuItemDetailView;
 
 import java.util.List;
 
-public class CartDetailModel {
+class CartDetailModel {
     private final CartDetailView cartDetailView;
 
     CartDetailModel(CartDetailView cartDetailView) {

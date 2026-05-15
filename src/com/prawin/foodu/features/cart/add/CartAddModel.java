@@ -7,7 +7,7 @@ import com.prawin.foodu.features.menuitem.add.MenuItemAddView;
 
 import java.util.List;
 
-public class CartAddModel {
+class CartAddModel {
     private final CartAddView cartAddView;
     CartAddModel(CartAddView cartAddView) {
         this.cartAddView = cartAddView;

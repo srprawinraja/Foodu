@@ -5,7 +5,7 @@ import com.prawin.foodu.data.repositary.FooduDB;
 
 import java.util.List;
 
-public class RestaurantDetailModel {
+class RestaurantDetailModel {
     private final RestaurantDetailView restaurantDetailView;
 
     RestaurantDetailModel(RestaurantDetailView restaurantDetailView) {

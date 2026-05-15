@@ -32,11 +32,11 @@ public class OrderUpdateView {
         }
 
         Scanner scanner = ConsoleInput.getScanner();
-        System.out.print("\nEnter the ID of the order you want to update (or '0' to cancel): ");
+        System.out.print("\nEnter the ID of the order you want to update (or '-1' to cancel): ");
         String idInput = scanner.nextLine();
         try {
             Long orderId = Long.parseLong(idInput);
-            if (orderId == 0) return;
+            if (orderId == -1) return;
 
             System.out.println("Select new status:");
             System.out.println("1. ACCEPTED");

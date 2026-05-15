@@ -8,7 +8,7 @@ import com.prawin.foodu.features.admin.add.AdminAddView;
 import java.util.List;
 import java.util.regex.Pattern;
 
-public class RestaurantSelectModel {
+class RestaurantSelectModel {
 
     private final RestaurantSelectView restaurantSelectView;
     RestaurantSelectModel(RestaurantSelectView restaurantSelectView) {

@@ -1,7 +1,6 @@
 package com.prawin.foodu.features.order.detail;
 
 import com.prawin.foodu.data.dto.*;
-import com.prawin.foodu.features.menuitem.detail.MenuItemDetailModel;
 import com.prawin.foodu.util.ConsoleInput;
 
 import java.util.List;

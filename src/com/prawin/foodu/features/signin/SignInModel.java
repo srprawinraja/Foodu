@@ -62,8 +62,7 @@ class SignInModel {
             if(restaurant == null){
                 signInView.onSignInFailed("Restaurant not found");
                 return;
-            }
-            signInView.onSignInSuccessful(restaurant);
+            } else signInView.onSignInSuccessful(restaurant);
 
         }
         signInView.onSignInSuccessful(user);

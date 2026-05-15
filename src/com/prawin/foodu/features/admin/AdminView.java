@@ -16,7 +16,7 @@ public class AdminView {
     public void init(){
         adminModel.init(currentAdmin);
     }
-    void showMenuItemMenu(){
+    void showAdminMenu(){
         while(true) {
             System.out.println();
             System.out.println("Admin");

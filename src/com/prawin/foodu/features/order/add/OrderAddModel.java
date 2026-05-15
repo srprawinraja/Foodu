@@ -5,7 +5,7 @@ import com.prawin.foodu.data.dto.Order;
 import com.prawin.foodu.data.repositary.FooduDB;
 import com.prawin.foodu.features.menuitem.add.MenuItemAddView;
 
-public class OrderAddModel {
+class OrderAddModel {
     private final OrderAddView orderAddView;
     OrderAddModel(OrderAddView orderAddView) {
         this.orderAddView = orderAddView;

@@ -5,7 +5,7 @@ import com.prawin.foodu.data.repositary.FooduDB;
 
 import java.util.List;
 
-public class MenuItemDetailModel {
+class MenuItemDetailModel {
     private final MenuItemDetailView menuItemDetailView;
 
     MenuItemDetailModel(MenuItemDetailView menuItemDetailView) {

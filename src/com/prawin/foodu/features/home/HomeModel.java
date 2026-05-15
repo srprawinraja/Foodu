@@ -3,7 +3,7 @@ package com.prawin.foodu.features.home;
 import com.prawin.foodu.data.dto.User;
 import com.prawin.foodu.features.admin.AdminView;
 
-public class HomeModel {
+class HomeModel {
     private final HomeView homeView;
     HomeModel(HomeView homeView) {
         this.homeView = homeView;
@@ -13,7 +13,7 @@ public class HomeModel {
             homeView.showUnauthorized();
             return;
         }
-        homeView.showMenuItemMenu();
+        homeView.showCustomerMenu();
     }
 }
 

@@ -6,7 +6,7 @@ import com.prawin.foodu.data.repositary.FooduDB;
 import java.util.Locale;
 import java.util.regex.Pattern;
 
-public class AdminAddModel {
+class AdminAddModel {
     private static final Pattern EMAIL_PATTERN = Pattern.compile(
             "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$");
     private static final Pattern MOBILE_PATTERN = Pattern.compile("^[6-9]\\d{9}$");

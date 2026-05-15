@@ -4,7 +4,6 @@ import com.prawin.foodu.data.dto.MenuItem;
 import com.prawin.foodu.data.dto.Order;
 import com.prawin.foodu.data.dto.Restaurant;
 import com.prawin.foodu.data.dto.User;
-import com.prawin.foodu.features.menuitem.add.MenuItemAddModel;
 import com.prawin.foodu.util.ConsoleInput;
 import com.prawin.foodu.util.ParserHelper;
 
